@@ -240,7 +240,7 @@ def poolita(poolitatavRida):
         pass
     
     # POOLITAMINE KOMAGA SIDESÕNA JUUREST
-    sidesõnad = [', et', ', sest', ', aga', ', vaid', ', kuid', ', ent', ', kuna', ', siis', ', kes', ', mistõttu', ', mispärast', ", kuigi", ", ja"]
+    sidesõnad = [', et', ', sest', ', aga', ', vaid', ', kuid', ', ent', ', kuna', ', siis', ', kes', ', mistõttu', ', mispärast', ", selletõttu", ", sellepärast", ", seepärast", ", kuigi", ", ja", ", nagu", ", mille", ", seda", ", mida"]
     for index, i in enumerate(reversed(poolitatavRida)):
         if type(i) == str:
             variant = max((item for item in sidesõnad if item in i),
