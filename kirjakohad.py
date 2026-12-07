@@ -211,6 +211,20 @@ def poolita(poolitatavRida):
     except:
         pass
     
+    # POOLITAMINE KÜSIMÄRGIST JA HÜÜUMÄRGIST
+    try:
+        tagasi1, tagasi2 = poolitaMärgiJärgi("!? ", poolitatavRida, lubatudLõikamiseAla)
+        return tagasi1, tagasi2
+    except:
+        pass
+    
+    # POOLITAMINE KÜSIMÄRGIST JA HÜÜUMÄRGIST 2
+    try:
+        tagasi1, tagasi2 = poolitaMärgiJärgi("?! ", poolitatavRida, lubatudLõikamiseAla)
+        return tagasi1, tagasi2
+    except:
+        pass
+    
     # POOLITAMINE HÜÜUMÄRGIST
     try:
         tagasi1, tagasi2 = poolitaMärgiJärgi("! ", poolitatavRida, lubatudLõikamiseAla)
