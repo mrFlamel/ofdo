@@ -172,7 +172,8 @@ if sisend[0] == False:
         "helene": "Helene Luhamets",
         "mihkel": "Mihkel Luhamets",
         "mareli": "Mareli Pärtelpoeg",
-        "olev": "Olev Põld",}
+        "olev": "Olev Põld",
+        "martin": "Martin Kusnets"}
     kaamerad = input("Kaameraid juhtis: ")
     kaamerad = (tehnikaruum.get(kaamerad.lower(), kaamerad) or "+++") + " "
     heli = input("Heli eest vastutas: ")
