@@ -10,7 +10,7 @@ import slaidigeneraatorid as slaidilooja
 import pyhad
 import uuendaja
 
-VERSIOON = "v112"
+VERSIOON = "v113"
 PYTHON = False # False - selleks, et python compilida; True - selleks, et testida pythonit
 
 
