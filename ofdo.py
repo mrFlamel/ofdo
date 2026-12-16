@@ -315,6 +315,9 @@ viimaneNumber = kirjakohad.slaididele(slaidid, viimaneRida, viimaneNumber, body)
 if lugemine2üldasukoht == "evangeelium":
     slaidilooja.ühereaTekst(str(viimaneNumber+1), "Kiitus olgu Sulle, oh Kristus!", body)
     viimaneNumber += 1
+elif kord != "paast":
+    slaidilooja.ühereaTekst(str(viimaneNumber+1), "Halleluuja! Halleluuja! Halleluuja!", body)
+    viimaneNumber += 1
 else:
     slaidilooja.ühereaTekst(str(viimaneNumber+1), "Tänu olgu Jumalale!", body)
     viimaneNumber += 1
